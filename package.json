@@ -1,0 +1,89 @@
+{
+  "name": "geesuite",
+  "productName": "geeSuite",
+  "version": "1.0.1",
+  "description": "Launcher and showcase for geeMail, geePresent and geeWrite",
+  "main": "src/main.js",
+  "homepage": "https://github.com/Mwixy/geeSuite",
+  "author": {
+    "name": "Mwixy",
+    "email": "137167320+Mwixy@users.noreply.github.com"
+  },
+  "license": "MIT",
+  "scripts": {
+    "start": "electron .",
+    "icon": "electron scripts/make-icon.js",
+    "shots": "electron scripts/capture.js",
+    "dist": "electron-builder --linux deb AppImage",
+    "dist:win": "electron-builder --win nsis zip"
+  },
+  "dependencies": {
+    "material-symbols": "^0.27.0"
+  },
+  "devDependencies": {
+    "electron": "^33.2.0",
+    "electron-builder": "^25.1.8"
+  },
+  "allowScripts": {
+    "electron@33.4.11": true
+  },
+  "build": {
+    "appId": "org.geesuite.app",
+    "productName": "geeSuite",
+    "files": [
+      "src/**/*",
+      "build/icons/**/*"
+    ],
+    "linux": {
+      "target": [
+        "deb",
+        "AppImage"
+      ],
+      "category": "Office;Utility",
+      "icon": "build/icons",
+      "executableName": "geesuite",
+      "maintainer": "Mwixy <137167320+Mwixy@users.noreply.github.com>",
+      "synopsis": "Launcher for geeMail, geePresent and geeWrite",
+      "description": "geeSuite showcases and launches geeMail, geePresent and geeWrite."
+    },
+    "deb": {
+      "packageCategory": "utils",
+      "priority": "optional",
+      "recommends": [
+        "geemail",
+        "geepresent",
+        "geewrite"
+      ]
+    },
+    "win": {
+      "icon": "build/icon.ico",
+      "target": [
+        "nsis",
+        "zip"
+      ]
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "geeSuite",
+      "installerIcon": "build/icon.ico",
+      "uninstallerIcon": "build/icon.ico"
+    },
+    "snap": {
+      "grade": "stable",
+      "confinement": "strict",
+      "summary": "Launcher for geeMail, geePresent and geeWrite",
+      "base": "core22",
+      "plugs": [
+        "default"
+      ]
+    }
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Mwixy/geeSuite.git"
+  }
+}
