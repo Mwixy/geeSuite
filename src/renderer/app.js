@@ -7,7 +7,7 @@
 
   const APPS = [
     {
-      id: 'geemail', name: 'geeMail', kind: 'Email', icon: 'apps/geemail.png', version: '1.0.1',
+      id: 'geemail', name: 'geeMail', kind: 'Email', icon: 'apps/geemail.png', version: '1.0.2',
       about: 'Email client for any IMAP/SMTP account: Gmail, Outlook, Yandex, iCloud or your own server. The interface is in Turkish.',
       shots: [['shots/geemail-1.jpg', 'Inbox'], ['shots/geemail-2.jpg', 'Reading a message']],
       facts: [
@@ -18,7 +18,7 @@
       ],
     },
     {
-      id: 'geepresent', name: 'geePresent', kind: 'Presentations', icon: 'apps/geepresent.png', version: '1.0.0',
+      id: 'geepresent', name: 'geePresent', kind: 'Presentations', icon: 'apps/geepresent.png', version: '1.0.1',
       about: 'Opens, edits and saves PowerPoint files. Themes, layouts, shapes, tables, charts, transitions and animations, with a presenter view for the slide show.',
       shots: [['shots/geepresent-1.jpg', 'Editing a deck'], ['shots/geepresent-2.jpg', 'Start screen']],
       facts: [
@@ -29,7 +29,7 @@
       ],
     },
     {
-      id: 'geewrite', name: 'geeWrite', kind: 'Documents', icon: 'apps/geewrite.png', version: '1.0.1',
+      id: 'geewrite', name: 'geeWrite', kind: 'Documents', icon: 'apps/geewrite.png', version: '1.0.2',
       about: 'Word processor for .docx files. Type / to insert things, use Markdown shortcuts, and drag pictures anywhere on the page, including over the text.',
       shots: [['shots/geewrite-1.jpg', 'A document with a table and pictures'], ['shots/geewrite-2.jpg', 'Start screen']],
       facts: [
